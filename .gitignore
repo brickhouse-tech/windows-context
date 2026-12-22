@@ -1,0 +1,5 @@
+# Machine-local sync-agents state and generated files
+.sync/
+index/
+.quarantine/
+*.replaced-by-sync-agents

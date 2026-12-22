@@ -10,6 +10,7 @@ Agent skills and rules for a Windows machine. Everything lives under `.agents/`,
 | `.agents/rules/` | Rules for every agent (none yet). |
 | `.agents/config` | sync-agents targets. |
 
+See [docs/mw4-track.md](docs/mw4-track.md) for how the MW4 tracker works, with examples.
 ## Install
 
 Requires Windows Developer Mode, because sync-agents links files with symlinks. The `~/.agents` link itself is a junction, which needs no admin rights.

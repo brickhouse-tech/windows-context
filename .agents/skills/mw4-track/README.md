@@ -2,14 +2,14 @@
 
 `mw4-track` keeps a player's Modern Warfare 4 progress up to date. It reads progress from game screenshots or chat. It marks what it can on the [dmzhub.gg](https://dmzhub.gg) trackers, and keeps everything else in a local file.
 
-The skill's own instructions are in [`.agents/skills/mw4-track/SKILL.md`](../.agents/skills/mw4-track/SKILL.md). This page explains how it works and shows examples.
+The skill's own instructions are in [`.agents/skills/mw4-track/SKILL.md`](SKILL.md). This page explains how it works and shows examples.
 
 ## Requirements
 
 - Claude Code, started with `claude --chrome`, or with Chrome turned on through `/chrome`.
 - The [Claude extension](https://chromewebstore.google.com/detail/claude/fcoeoabgfenejglbffodgkkbkcdhcgfn) in Brave or another Chromium browser, signed in.
 - A dmzhub.gg account, signed in to in that browser. The skill never types or reads passwords. If the site is signed out, the skill stops and asks you to sign in.
-- This repo installed as described in the [README](../README.md).
+- This repo installed as described in the [README](../../../README.md).
 
 dmzhub.gg blocks scripted requests with HTTP 403, so the skill works only through your real browser session.
 

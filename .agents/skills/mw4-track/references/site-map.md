@@ -18,7 +18,7 @@ Last checked: 2026-12-22, signed in, in Brave through Claude in Chrome.
 - Class filters: All, AR, SMG, SHOTGUN, LMG, RIFLE, SNIPER, Pistol, Launcher, MELEE.
 - Each weapon card has 14 buttons labelled `Mark <camo> as completed`, in order: Military 1-8, three weapon-specific specials, Gold, Platinum, Harmonic Break. Button labels do not name the weapon, so find the card first (`Add <WEAPON> to favourites`) and use the buttons after it.
 - Type the weapon name in "Search weapons" to show only its card. The card's top row is Military 1-8 and its bottom row is the three specials, a gap, then Gold, Platinum and Harmonic Break. The card header shows `N/14` once marks load.
-- Marking a camo marks every camo below it, so use one click per weapon: Gold for "through Gold", the highest Military for a partial Military run. Use refs from `find` (`Mark <camo> as completed`), not coordinates. Then check the card header shows the expected `N/14`. Specials may not cascade into each other; when only some specials are done, click each one.
+- Marking a camo marks every camo below it, so use one click per weapon: Gold for "through Gold", the highest Military for a partial Military run. Use refs from `find` (`Mark <camo> as completed`), not coordinates. Then check the card header shows the expected `N/14`. Gold cascades through the specials too (TYPE 73 went 0 to 12/14 from one Gold click). Specials may not cascade into each other; when only some specials are done, click each one.
 - Partial progress: not stored. Partial counts go to `progress.json`.
 
 ## Reading the game's camo screen

@@ -13,6 +13,14 @@ Create the file with this shape if it is missing. Use weapon and camo names exac
     "rank": { "level": 55, "prestige": 1 },
     "challenges": { "Daily: 10 kills with SMGs": { "done": false, "progress": "6/10" } }
   },
+  "dmz": {
+    "printer": {
+      "Bank":       { "<recipe>": { "unlocked": true, "collected": false, "ingredients": ["1/6", "21/8", "4/10"] } },
+      "Items":      {},
+      "Weapon":     {},
+      "Ingredient": {}
+    }
+  },
   "pending": [
     { "tracker": "Camo / AR", "item": "M4", "change": "mark through Gold", "confidence": "medium", "source": "Shot_001.png" }
   ],

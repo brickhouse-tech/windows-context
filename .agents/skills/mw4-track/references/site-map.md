@@ -25,6 +25,7 @@ Last checked: 2026-12-22, signed in, in Brave through Claude in Chrome.
 
 - "N/15 CAMOS COLLECTED" counts the same ladder plus Divergence: 8 Military + 3 specials + Gold + Platinum + Harmonic Break + Divergence. 12/15 means everything through Gold.
 - The detail panel names the next locked camo and its challenge with a count, such as `2/100`.
+- Only the selected weapon has a detail panel. Every other weapon card's tile shows its next locked camo: the dark Platinum tile with a padlock means through Gold (12/15); a gold swatch means Gold is next (all specials done, 11/15); a Military pattern or special pattern means that camo is next. Military Camo 1 is the blurry brown hex pattern (seen on PM-40 ANVIL, 2026-12-30), so a weapon showing it is at 0/15. It is not yet confirmed whether Military 2-8 patterns are shared across weapons, so for those, log the tile and ask for a screenshot with that weapon selected.
 
 ## DMZ Orders
 
@@ -39,4 +40,4 @@ Last checked: 2026-12-22, signed in, in Brave through Claude in Chrome.
 | Weapon Manuals | ? | ? | ? |
 | Upgrades | ? | ? | ? |
 | Loot Tracker | /loot-tracker | ? | ? |
-| Recipe Collection | /3d-printer | ? | ? |
+| Recipe Collection | /3d-printer | ? | ? (game has four categories: Bank, Items, Weapon, Ingredient; check whether the site splits them the same way) |
